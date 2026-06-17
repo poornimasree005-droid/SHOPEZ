@@ -6,6 +6,7 @@ ShopEZ is a next-generation MERN stack stock trading simulation and investment p
 
 *   **GitHub Repository**: [https://github.com/Poojithapoori/ShopEZ-Stock-Trading](https://github.com/Poojithapoori/ShopEZ-Stock-Trading)
 *   **Live Demo App**: [https://shopez-stock-trading.vercel.app/](https://shopez-stock-trading.vercel.app/)
+*   **Local Demo App**: [http://localhost:5173](http://localhost:5173)
 
 ## 🚀 Key Features
 
